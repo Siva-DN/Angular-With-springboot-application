@@ -39,6 +39,10 @@ public class StudentController {
 		return this.studentRepository.findAll();
 	}
 
+//	@GetMapping
+//	public List<StudentEntity> getAllStudents() {
+//		return this.studentRepository.findAll();
+//	}
 	@DeleteMapping("/{id}")
 	public Map deleteById(@PathVariable(value = "id") Long id) throws ResourceNotFoundException {
 		StudentEntity student = studentRepository.findById(id)
